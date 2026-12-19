@@ -450,6 +450,9 @@ export default function Footer() {
                 <li>
                   <Link href="/test-series">Test-Series</Link>
                 </li>
+                <li>
+                  <Link href="/results">Results</Link>
+                </li>
               </ul>
             </div>
           </div>
